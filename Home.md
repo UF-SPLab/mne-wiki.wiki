@@ -1,4 +1,4 @@
-Welcome to the open-science-mne-wiki wiki!
+# Welcome to the open-science-mne-wiki wiki!
 
 This repo generates a website that can be found here [uf-splab.github.io/mne-wiki/](https://uf-splab.github.io/mne-wiki/).
 [Go to this website](https://quarto.org/docs/websites/website-blog.html#posts-directory) for instructions on how to create a post.
